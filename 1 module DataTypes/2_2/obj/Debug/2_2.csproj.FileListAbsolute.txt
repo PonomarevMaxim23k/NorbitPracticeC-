@@ -1,0 +1,7 @@
+D:\NORBIT C# Projects\2 module\2_2\bin\Debug\2_2.exe.config
+D:\NORBIT C# Projects\2 module\2_2\bin\Debug\2_2.exe
+D:\NORBIT C# Projects\2 module\2_2\bin\Debug\2_2.pdb
+D:\NORBIT C# Projects\2 module\2_2\obj\Debug\2_2.csproj.AssemblyReference.cache
+D:\NORBIT C# Projects\2 module\2_2\obj\Debug\2_2.csproj.CoreCompileInputs.cache
+D:\NORBIT C# Projects\2 module\2_2\obj\Debug\2_2.exe
+D:\NORBIT C# Projects\2 module\2_2\obj\Debug\2_2.pdb
