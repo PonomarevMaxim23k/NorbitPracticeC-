@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BookingSystem.Tests/BookingSystem.Tests.csproj" Id="44c1c907-c4d0-479f-bb44-3d5ee29adfb4" />
+  <Project Path="BookingSystem/BookingSystem.csproj" Id="9311f355-edb9-43cf-9cf6-449763f8f3d4" />
+</Solution>
