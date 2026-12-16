@@ -1,0 +1,7 @@
+SELECT 
+    d.devname AS Developer,
+    COUNT(g.ID) AS TotalGames
+FROM developers d
+JOIN Games g ON d.ID = g.developerid
+GROUP BY d.devname
+HAVING COUNT(g.ID) > 1;

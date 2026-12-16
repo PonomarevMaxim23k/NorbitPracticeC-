@@ -1,0 +1,16 @@
+--изменение
+UPDATE developers
+SET StaffCounter = StaffCounter + 500
+WHERE devname = 'HoYoverse';
+
+-- Проверка результата
+SELECT devname, StaffCounter FROM developers WHERE devname = 'HoYoverse';
+
+
+--удаление
+
+DELETE FROM Playersregister
+WHERE playerid = (SELECT ID FROM Players WHERE nickname = 'Ivan');
+
+-- Проверка
+SELECT * FROM Playersregister WHERE playerid = (SELECT ID FROM Players WHERE nickname = 'Ivan');

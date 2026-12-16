@@ -1,0 +1,9 @@
+SELECT 
+    g.title AS GameTitle,
+    d.devname AS DeveloperName,
+    d.Subscribers
+FROM Games g
+JOIN developers d ON g.developerid = d.ID
+WHERE g.singleplayer = 0 
+  AND d.Subscribers > 10000000
+ORDER BY d.Subscribers DESC;

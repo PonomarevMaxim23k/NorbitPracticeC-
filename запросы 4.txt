@@ -1,0 +1,30 @@
+--левое
+SELECT 
+    g.title AS GameTitle,
+    d.devname AS Developer,
+    gl.Link AS StoreLink
+FROM Games g
+LEFT JOIN GameLinks gl ON g.ID = gl.GameID
+LEFT JOIN developers d ON g.developerid = d.ID
+ORDER BY g.title;
+
+--правое
+SELECT 
+    p.nickname AS PlayerNickname,
+    pr.tournamentid,
+    pr.registerdate
+FROM Playersregister pr
+RIGHT JOIN Players p ON pr.playerid = p.ID
+ORDER BY p.nickname;
+
+--inner
+SELECT 
+    p.nickname AS PlayerNickname,
+    t.TournamentDate,
+    ct.title AS TournamentType,
+    pr.registerdate
+FROM Playersregister pr
+INNER JOIN Players p ON pr.playerid = p.ID
+INNER JOIN Tournaments t ON pr.tournamentid = t.ID
+INNER JOIN CompetitionsTypes ct ON t.competitiontypeid = ct.ID
+ORDER BY pr.registerdate DESC;
