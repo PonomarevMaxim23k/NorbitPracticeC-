@@ -1,0 +1,6 @@
+GET-запрос в ЦБ - успешно, скрин 1;
+GET-запрос на https://dummy.restapiexample.com - ошибка со стороны хоста, скрин 2;
+POST-запрос на https://dummy.restapiexample.com - ошибка со стороны хоста, скрин 3;
+Использовал альтернативный сайт: reqres.in для GET и POST запросов:
+GET-запрос на https://reqres.in - успешно, скрин 4;
+POST-запрос на https://reqres.in - успешно, скрин 5;
